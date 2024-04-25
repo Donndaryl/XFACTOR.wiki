@@ -34,5 +34,5 @@ Il est installé en local, et nous permettra d'éffectuer des tâches tels que:
 # Docker
 Le logiciel Docker est une technologie de conteneurisation qui permet la création et l'utilisation de conteneurs Linux, nous pouvons donc pour chaque service de notre système le faire tourner dans un conteneurs.
 
-#DockerHub
+# DockerHub
 Après contruction de l'image Docker, il est pushé sur DockerHub de façon à être accéssible depuis l'internet l'ors de la création des différents conteneurs
