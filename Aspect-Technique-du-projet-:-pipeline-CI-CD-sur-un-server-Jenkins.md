@@ -1,4 +1,8 @@
 # # Dev
+
+# Database
+Mysql
+
 # Backend 
 L'application backend est developpé en Java la version 17 plus précisement, elle contient les API nécessaire pour pouvoir inteagir avec la base de donné.
 Plusieurs packages ont été developpé à savoir : 
@@ -15,6 +19,7 @@ Plusieurs packages ont été developpé à savoir :
 Application angular 17, utilise node 17. Ici plusieurs composants sont developpés pour inteagir avec l'application Backend.
 
 # # OPs
+
 # Ngrok
 utilisé pour exposer notre serveur jenkins qui est en local sur internetn ceci pour mieux communiquer avec le SCM (Source Code Management)
 # Jenkins server
@@ -25,3 +30,6 @@ Il est installé en local, et nous permettra d'éffectuer des tâches tels que:
 * Déploiement Continu: En plus de la construction et des tests, Jenkins facilite également le déploiement continu des applications. Il peut automatiser le processus de déploiement sur différents environnements tels que les environnements de développement, de test, de pré-production et de production.
 * Extensibilité: Jenkins est très extensible grâce à son écosystème de plugins. Il existe une large gamme de plugins disponibles pour étendre les fonctionnalités de Jenkins selon les besoins spécifiques d'une équipe ou d'un projet.
 * Surveillance et Notification (Grace au webHook): Jenkins offre des fonctionnalités de surveillance et de notification pour informer les développeurs des résultats des builds et des tests, ainsi que des éventuels problèmes rencontrés.
+
+# Docker
+Le logiciel Docker est une technologie de conteneurisation qui permet la création et l'utilisation de conteneurs Linux, nous pouvons donc pour chaque service de notre système le faire tourner dans un conteneurs.
