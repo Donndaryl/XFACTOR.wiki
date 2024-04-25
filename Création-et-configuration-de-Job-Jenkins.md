@@ -1,2 +1,11 @@
+![ngrockExpose](https://github.com/Donndaryl/XFACTOR/assets/119432136/49bbf4d9-f681-4b91-a7a7-ca0e13135fa7)
 ![#1](https://github.com/Donndaryl/XFACTOR/assets/119432136/5e6e9f57-0b98-4fcc-8e0f-83a5905ac055)
 ![#2](https://github.com/Donndaryl/XFACTOR/assets/119432136/e6887a40-45ff-4797-9ae3-1e944d3270ac)
+![#3](https://github.com/Donndaryl/XFACTOR/assets/119432136/1787481e-7698-4cb4-9b7b-fa6770a8ecb4)
+![#4](https://github.com/Donndaryl/XFACTOR/assets/119432136/d3eccd91-8cfc-46e9-a64d-f6e3dba3dd16)
+![#5](https://github.com/Donndaryl/XFACTOR/assets/119432136/4836f35e-a570-4032-aae6-82cb07035e30)
+![dockerhub acces token](https://github.com/Donndaryl/XFACTOR/assets/119432136/fd551db6-d9fb-4fe7-b63c-25b694b837e1)
+![jenkins home](https://github.com/Donndaryl/XFACTOR/assets/119432136/cb368d9c-95f8-4d4c-b8b7-a668f53229d6)
+![Jenkins-server-login](https://github.com/Donndaryl/XFACTOR/assets/119432136/eb58a4d0-c5db-4116-88d7-d1793af3ee84)
+![jenskins server stage running](https://github.com/Donndaryl/XFACTOR/assets/119432136/5dfd6002-2b3c-417a-aabc-2090247b933b)
+
